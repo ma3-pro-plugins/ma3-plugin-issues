@@ -12,7 +12,7 @@ signalTable.onButtonClicked = function(caller)
         end
     end
 
-    local useWorkaround = true
+    local useWorkaround = false
     if useWorkaround then
         -- The Workaround is to use a Timer to handle this in a new thread
         Timer(handleClick, 0, 1)
